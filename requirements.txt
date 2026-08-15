@@ -8,3 +8,8 @@ solana>=0.34.0
 pyarrow
 streamlit>=1.30.0
 plotly>=5.18.0
+streamlit
+pandas
+duckdb
+python-dotenv
+base58
