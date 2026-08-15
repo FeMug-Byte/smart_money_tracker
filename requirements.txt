@@ -1,0 +1,10 @@
+websockets>=12.0
+aiohttp>=3.9.0
+polars>=0.20.0
+duckdb>=0.10.0
+python-dotenv>=1.0.0
+solders>=0.21.0
+solana>=0.34.0
+pyarrow
+streamlit>=1.30.0
+plotly>=5.18.0
